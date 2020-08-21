@@ -1,4 +1,4 @@
-# ACCESS METHOD
+# ACCESS METHODS
 
 # Question 1
 How will you access the third position of the following array?
