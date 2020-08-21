@@ -1,3 +1,5 @@
+# ACCESS METHOD
+
 # Question 1
 How will you access the third position of the following array?
 
