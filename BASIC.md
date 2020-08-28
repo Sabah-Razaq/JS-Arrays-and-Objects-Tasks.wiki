@@ -4,8 +4,8 @@
 How will you access the third position of the following array?
 
                      let arr = [5, 10, 15]
-**                     solution:**
-                     console.log(arr[2]);
+> **                     solution:**
+`                     console.log(arr[2]);`
 # Question 2
 How will you access the second element, degree from the following object?
 
